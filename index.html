@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chave Segura | Vistoria de Imóveis e Engenharia</title>
+    <!-- Importação do arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho e Menu de Navegação -->
+    <header class="cabecalho">
+        <div class="container cabecalho-conteudo">
+            <a href="#inicio" class="logo">
+                <span class="logo-icone">🔑</span> Chave <strong>Segura</strong>
+            </a>
+
+            <!-- Botão do Menu Mobile -->
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir Menu">
+                ☰
+            </button>
+
+            <!-- Links de Navegação -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#loja">Planos & Loja</a></li>
+                    <li><a href="#simulador">Simulador</a></li>
+                    <li><a href="#checklist">Checklist</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+
+            <!-- Botão do Carrinho de Compras -->
+            <button class="btn-carrinho" id="abrir-carrinho">
+                🛒 Carrinho (<span id="contador-carrinho">0</span>)
+            </button>
+        </div>
+    </header>
+
+    <!-- Seção Principal (Hero) -->
+    <section id="inicio" class="hero">
+        <div class="container hero-conteudo">
+            <div class="hero-texto">
+                <span class="badge">Engenharia & Inspeção Predial</span>
+                <h1>Receba as chaves do seu imóvel com total segurança e zero dor de cabeça.</h1>
+                <p>Identificamos falhas ocultas, problemas elétricos, hidráulicos e de acabamento antes que você assine o termo de entrega com a construtora.</p>
+                <div class="hero-botoes">
+                    <a href="#loja" class="btn btn-primario">Contratar Vistoria</a>
+                    <a href="#simulador" class="btn btn-secundario">Simular Orçamento</a>
+                </div>
+            </div>
+            <div class="hero-imagem">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQvIkyPgy0yrh9SxuRU6YOU6NXAYWbLAAhIWU-TTzynbfyMSBbRFon-HT1&s=10" alt="Engenheiro realizando vistoria técnica em apartamento">
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 1: Sobre a Empresa e Diferenciais -->
+    <section id="sobre" class="secao">
+        <div class="container">
+            <div class="titulo-secao">
+                <h2>Por que escolher a Chave Segura?</h2>
+                <p>Atendemos compradores de apartamentos na planta, imóveis usados e construtoras que buscam excelência técnica.</p>
+            </div>
+
+            <div class="grid-cards">
+                <div class="card-info">
+                    <div class="icone-card">📋</div>
+                    <h3>Laudo Técnico Completo</h3>
+                    <p>Relatório fotográfico detalhado com apontamento de normas da ABNT, pronto para ser entregue à construtora.</p>
+                </div>
+                <div class="card-info">
+                    <div class="icone-card">🛠️</div>
+                    <h3>Equipamentos de Precisão</h3>
+                    <p>Utilizamos nível a laser, termografia, testadores de tomada e medidores de umidade para achar o que os olhos não veem.</p>
+                </div>
+                <div class="card-info">
+                    <div class="icone-card">👷</div>
+                    <h3>Engenheiros Especialistas</h3>
+                    <p>Equipe registrada no CREA com ampla experiência em patologias da construção civil e entrega de obras.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 2: Loja Virtual (Serviços e Kits) -->
+    <section id="loja" class="secao fundo-alternativo">
+        <div class="container">
+            <div class="titulo-secao">
+                <h2>Nossos Serviços & Produtos</h2>
+                <p>Escolha o pacote ideal para o seu imóvel ou adicione ferramentas de inspeção ao seu carrinho.</p>
+            </div>
+
+            <div class="grid-loja">
+                <!-- Produto 1 -->
+                <div class="card-produto">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=600&q=80" alt="Vistoria Apartamento Novo">
+                    <div class="produto-info">
+                        <span class="categoria">Serviço Técnico</span>
+                        <h3>Vistoria Entrega de Chaves</h3>
+                        <p>Inspeção completa para apartamentos novos de até 70m². Inclui laudo fotográfico em PDF.</p>
+                        <div class="preco">R$ 490,00</div>
+                        <button class="btn btn-primario btn-full" onclick="adicionarAoCarrinho('Vistoria Entrega de Chaves', 490)">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="card-produto">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80" alt="Vistoria Casa e Alto Padrão">
+                    <div class="produto-info">
+                        <span class="categoria">Serviço Premium</span>
+                        <h3>Vistoria Casa / Alto Padrão</h3>
+                        <p>Para imóveis de 71m² a 180m². Inclui termografia para detecção de vazamentos ocultos e ART.</p>
+                        <div class="preco">R$ 890,00</div>
+                        <button class="btn btn-primario btn-full" onclick="adicionarAoCarrinho('Vistoria Casa / Alto Padrão', 890)">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="card-produto">
+                    <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=600&q=80" alt="Vistoria Construtora">
+                    <div class="produto-info">
+                        <span class="categoria">Corporativo / Obra</span>
+                        <h3>Pacote Pré-Entrega Construtora</h3>
+                        <p>Auditoria técnica de qualidade para construtoras antes da convocação dos proprietários (até 10 unidades).</p>
+                        <div class="preco">R$ 3.200,00</div>
+                        <button class="btn btn-primario btn-full" onclick="adicionarAoCarrinho('Pacote Pré-Entrega Construtora', 3200)">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produto 4 -->
+                <div class="card-produto">
+                    <img src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=600&q=80" alt="Kit Básico do Proprietário">
+                    <div class="produto-info">
+                        <span class="categoria">Produto Físico</span>
+                        <h3>Kit Básico de Auto-Inspeção</h3>
+                        <p>Contém testador de tomadas, trena laser, nível bolha e guia impresso de vistoria residencial.</p>
+                        <div class="preco">R$ 240,00</div>
+                        <button class="btn btn-primario btn-full" onclick="adicionarAoCarrinho('Kit Básico de Auto-Inspeção', 240)">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 3: Simulador de Orçamento Personalizado -->
+    <section id="simulador" class="secao">
+        <div class="container">
+            <div class="titulo-secao">
+                <h2>Simulador de Vistoria Sob Medida</h2>
+                <p>Calcule na hora o valor estimado da vistoria de acordo com as características do seu imóvel.</p>
+            </div>
+
+            <div class="box-simulador">
+                <div class="simulador-controles">
+                    <div class="campo-form">
+                        <label for="tipo-imovel">Tipo de Imóvel:</label>
+                        <select id="tipo-imovel">
+                            <option value="300">Apartamento Novo (na planta)</option>
+                            <option value="350">Imóvel Usado / Reforma</option>
+                            <option value="450">Casa / Sobrado</option>
+                            <option value="600">Galpão / Obra Comercial</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="metragem">Metragem aproximada: <strong id="valor-metragem">60</strong> m²</label>
+                        <input type="range" id="metragem" min="30" max="400" value="60" step="10">
+                    </div>
+
+                    <div class="campo-form checkbox-grupo">
+                        <label>
+                            <input type="checkbox" id="incluir-art" value="120">
+                            Incluir emissão de ART (Anotação de Responsabilidade Técnica) (+ R$ 120,00)
+                        </label>
+                        <label>
+                            <input type="checkbox" id="incluir-revistoria" value="180">
+                            Incluir 1 Revistoria após reparos da construtora (+ R$ 180,00)
+                        </label>
+                    </div>
+                </div>
+
+                <div class="simulador-resultado">
+                    <h3>Estimativa do Serviço</h3>
+                    <p class="valor-estimado" id="resultado-orcamento">R$ 480,00</p>
+                    <p class="detalhe-orcamento">Inclui visita técnica, equipamentos e laudo digital em até 48h.</p>
+                    <button class="btn btn-primario" id="btn-adicionar-simulado">
+                        Adicionar Orçamento ao Carrinho
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 4: Checklist Interativo (Alteração de Conteúdo por Abas) -->
+    <section id="checklist" class="secao fundo-alternativo">
+        <div class="container">
+            <div class="titulo-secao">
+                <h2>O que verificamos na sua vistoria?</h2>
+                <p>Clique nas categorias abaixo para explorar os itens inspecionados pela nossa equipe.</p>
+            </div>
+
+            <div class="abas-container">
+                <div class="abas-botoes">
+                    <button class="aba-btn ativa" data-alvo="acabamento">Pisos e Pintura</button>
+                    <button class="aba-btn" data-alvo="hidraulica">Hidráulica</button>
+                    <button class="aba-btn" data-alvo="eletrica">Elétrica</button>
+                    <button class="aba-btn" data-alvo="esquadrias">Portas e Janelas</button>
+                </div>
+
+                <div class="abas-conteudo" id="conteudo-checklist">
+                    <!-- O conteúdo será atualizado dinamicamente via JavaScript -->
+                    <h3>Pisos, Revestimentos e Pintura</h3>
+                    <ul>
+                        <li>✔ Teste de percussão em 100% dos pisos e azulejos para identificar peças ocas ou soltas.</li>
+                        <li>✔ Verificação de nivelamento e caimento adequado em áreas molhadas (banheiros e varandas).</li>
+                        <li>✔ Inspeção de rejuntes, manchas, fissuras, trincas e qualidade da pintura sob luz rasante.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 5: Formulário de Contato / Agendamento -->
+    <section id="contato" class="secao">
+        <div class="container">
+            <div class="titulo-secao">
+                <h2>Fale com um Engenheiro</h2>
+                <p>Tem dúvidas sobre a entrega do seu imóvel ou precisa de uma vistoria urgente? Envie uma mensagem.</p>
+            </div>
+
+            <form id="form-contato" class="form-contato" novalidate>
+                <div class="form-linha">
+                    <div class="campo-form">
+                        <label for="nome">Nome Completo *</label>
+                        <input type="text" id="nome" placeholder="Ex: João da Silva">
+                    </div>
+                    <div class="campo-form">
+                        <label for="email">E-mail *</label>
+                        <input type="email" id="email" placeholder="Ex: joao@email.com">
+                    </div>
+                </div>
+
+                <div class="form-linha">
+                    <div class="campo-form">
+                        <label for="telefone">Telefone / WhatsApp *</label>
+                        <input type="tel" id="telefone" placeholder="Ex: (11) 99999-9999">
+                    </div>
+                    <div class="campo-form">
+                        <label for="perfil">Você é:</label>
+                        <select id="perfil">
+                            <option value="comprador">Comprador de Apartamento / Casa</option>
+                            <option value="construtora">Construtora / Incorporadora</option>
+                            <option value="imobiliaria">Corretor / Imobiliária</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="campo-form">
+                    <label for="mensagem">Detalhes do Imóvel ou Dúvida *</label>
+                    <textarea id="mensagem" rows="4" placeholder="Informe a cidade, metragem e previsão de entrega das chaves..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primario">Enviar Solicitação</button>
+                <p id="feedback-form" class="feedback-msg"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+            <div>
+                <h3>🔑 Chave Segura</h3>
+                <p>Engenharia Diagnóstica e Vistoria de Imóveis.</p>
+                <p>CREA-SP: 000000-0 | Atendimento em Jundiai e região.</p>
+            </div>
+            <div>
+                <h4>Contato Rápido</h4>
+                <p>📧 contato@chavesegura.com.br</p>
+                <p>📱 (16) 98203-4935</p>
+            </div>
+            <div>
+                <h4>Horário de Atendimento</h4>
+                <p>Segunda a Sexta: 08h às 18h</p>
+                <p>Sábados: 08h às 13h</p>
+            </div>
+        </div>
+        <div class="rodape-direitos">
+            <p>&copy; 2026 Chave Segura Vistorias. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Modal Lateral do Carrinho de Compras -->
+    <div class="modal-overlay" id="modal-carrinho">
+        <div class="modal-carrinho-box">
+            <div class="modal-header">
+                <h3>Seu Carrinho</h3>
+                <button class="btn-fechar" id="fechar-carrinho">&times;</button>
+            </div>
+            <div class="modal-body" id="lista-carrinho">
+                <p class="carrinho-vazio">Seu carrinho está vazio.</p>
+            </div>
+            <div class="modal-footer">
+                <div class="total-carrinho">
+                    <span>Total:</span>
+                    <strong id="valor-total-carrinho">R$ 0,00</strong>
+                </div>
+                <button class="btn btn-primario btn-full" id="btn-finalizar-compra">Finalizar Pedido</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notificação Flutuante (Toast) -->
+    <div id="toast" class="toast">Item adicionado ao carrinho!</div>
+
+    <!-- Importação do arquivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
